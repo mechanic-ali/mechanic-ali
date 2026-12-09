@@ -1,106 +1,80 @@
-# Hi 👋 I'm **Ali Ismayilli**
+# Hi, I'm Ali Ismayilli
 
-## Mechanical Engineering Student | 3D CAD & FEA (SolidWorks) | Rotating Equipment & Maintenance Focus | P\&ID Interpretation
+## Mechanical Engineering Student | CAD Design | Mechanical Engineering
 
-I am a Mechanical Engineering student at Baku Engineering University, specializing in **Machine Design** and **Automation**. Driven by a strong interest in the offshore oil & gas industry, I focus on transforming complex theoretical concepts into practical, reliable engineering solutions. My expertise lies in advanced 3D modeling, reverse-engineering mechanical assemblies, and interpreting industrial P\&ID schematics to support proactive maintenance operations.
+I'm a 4th-year Mechanical Engineering student at Baku Engineering University with experience in SolidWorks, AutoCAD, engineering analysis, 3D modelling, and technical drawing. I'm seeking an internship opportunity as a CAD Designer or Mechanical Design Intern.
 
------
+---
 
-### 📍 Location & Contact
+### Contact
 
-  - **Location:** Baku, Azerbaijan (Khatai district)
-  - **Email:** [eismayilli4@std.beu.edu.az](mailto:eismayilli4@std.beu.edu.az)
-  - **Portfolio:** [https://3dmech.tech/](https://3dmech.tech/) *(3D CAD Models & Engineering Drawings)*
-  - **LinkedIn:** [linkedin.com/in/əli-ismayıllı](https://www.google.com/search?q=https://www.linkedin.com/in/%C9%99li-ismay%C4%B1ll%C4%B1)
-  - **GitHub:** [mechanic-ali](https://github.com/mechanic-ali)
-  - **Transkript:** [Transkript (PDF)](https://3dmech.tech/transkript)
-  - **CV:** [CV (PDF)](https://3dmech.tech/cv)
+- **Phone:** +994 70 789 52 87
+- **Email:** [ali.ismayilli05@gmail.com](mailto:ali.ismayilli05@gmail.com)
+- **LinkedIn:** [ali-ismayill](https://linkedin.com/in/ali-ismayill)
+- **Portfolio:** [3dmech.tech](https://3dmech.tech/)
+- **GitHub:** [mechanic-ali](https://github.com/mechanic-ali)
 
------
+---
 
-### 🧩 Areas of Expertise
-
-  - **3D Modeling :** SolidWorks (Parts, Complex Assemblies, Basic Stress Simulation)
-  - **2D Drafting:** AutoCAD (Manufacturing Drawings, P\&ID Interpretation)
-
------
-
-### 🏅 Key Achievements
-
-  - **Academic Excellence in Core Engineering:** Achieved outstanding academic results in critical mechanical modules, notably **Machine Design (96/100)** and **Automation Basics (93/100)**.
-  - **Independent CAD & Design Portfolio:** Developed a comprehensive engineering portfolio (`3dmech.tech`) showcasing complex mechanical assemblies, 3D part modeling, and detailed manufacturing layouts.
-  - **Collaborative Engineering Projects:** Supported university engineering projects with high-precision technical drawings and structural analyses, ensuring design compliance and timely execution.
-
------
-
-### 🔧 Technical Skills (Visual Logos)
+### Technical Skills
 
 ![AutoCAD](https://img.shields.io/badge/AutoCAD-0696D7?style=for-the-badge&logo=autodesk&logoColor=white)
 ![SolidWorks](https://img.shields.io/badge/SolidWorks-E32224?style=for-the-badge&logo=solidworks&logoColor=white)
 
 | Category | Skills & Technologies |
 |----------|-----------------------|
-| **CAD & Modeling** | SolidWorks (Parts, Assembly, Simulation Intro), AutoCAD (2D/3D, P\&ID) |
-| **Mechanical Fundamentals** | Rotating Equipment Basics (Pumps, Compressors), GD\&T, Material Science |
-| **Analysis & Operations** | Structural Stress Analysis (FEA), Fluid/Thermodynamic basics, Maintenance workflows |
-| **Tools & Instruments** | Industrial workshop measurement tools (Micrometers, Calipers), AI-assisted design aids |
+| **Software** | SolidWorks, AutoCAD, MS Excel, Blender, SketchUp, SolidCAM, Ansys |
+| **Engineering & Automation** | Automation fundamentals, engineering calculations, 3D modelling, technical drawing |
+| **Interests** | CAD/CAM, 3D modelling, technical drawing, CNC machining |
 
------
+---
 
-### 💼 Professional & Academic Experience
+### Engineering Projects
 
-#### Independent & Academic CAD Design Projects (Sep 2023 – Present)
+#### Four-Bar Mechanism Analysis
+- Designed and analyzed a complete four-bar linkage mechanism for mechanical motion transmission.
+- Calculated displacement, velocity, and acceleration characteristics using analytical methods.
+- Produced detailed engineering drawings and assembly documentation in SolidWorks.
 
-  - Engineered and modeled multiple complex mechanical parts and assemblies using SolidWorks and AutoCAD, ensuring compliance with manufacturing standards.
-  - Developed functional mechanical prototypes, applying reverse-engineering techniques to improve design accuracy and optimize team workflows.
-  - Performed foundational structural analyses (FEA) and dimensional fit calculations to validate design integrity under operational loads.
+#### CAD Design Portfolio
+- Developed mechanical components and assemblies using SolidWorks and AutoCAD.
+- Created manufacturing-ready technical drawings with GD&T annotations.
+- Applied reverse-engineering techniques to existing mechanical systems and industrial equipment.
 
-#### Laboratory Practice – Mechanical Systems (Feb 2024 – Jun 2024)
+#### Engineering Laboratory Analysis
+- Conducted experiments in heat transfer, materials science, mechanics, and manufacturing processes.
+- Performed engineering calculations, data analysis, and technical reporting.
+- Interpreted experimental results using thermodynamics and heat transfer principles.
 
-  - Executed practical experiments focusing on material fatigue, mechanical component behavior, and system thermodynamics.
-  - Authored comprehensive technical laboratory reports, integrating precise micrometric measurements, formulas, and data analysis.
-  - Gained hands-on operational experience with industrial-grade workshop measurement instruments and calibration tools.
+---
 
------
+### Education
 
-### 🎓 Education
+**Bachelor of Mechanical Engineering (English Medium)**  
+Baku Engineering University (Baki Mühəndislik Universiteti) | 2023–2027  
+**GPA:** 81.4/100
 
-**Bachelor of Mechanical Engineering (English Sector)** *Baku Engineering University, Azerbaijan (Sep 2023 – Present)* - **Major GPA:** 85+ (Overall: 78.48)
+**Key Courses:** Heat Transfer, Machine Design, Automation Fundamentals, Thermodynamics, Manufacturing Technology
 
-  - **Relevant Coursework:** Machine Design *(Grade: 96/100 - A)*, Automation Basics *(Grade: 93/100 - A)*, Material Science, Thermodynamics, CAD Modeling & Engineering Graphics.
+---
 
------
+### Academic Achievements
 
-### 🌐 Languages
+- **Heat Transfer:** 97/100
+- **Machine Design:** 96/100
+- **Thermodynamics:** 93/100
+- **Bebras International Contest on Informatics and Computational Thinking:** Third place, ADA University, 2017
 
-  - **Azerbaijani:** Native
-  - **English:** Professional Working Proficiency (Targeting B2/C1 for Offshore operations)
-  - **Turkish:** Advanced (C1)
+---
 
------
+### Certifications
 
-### 📜 Certifications & Contests
+- **Future Engineers Scholarship Program – Mechanical Engineering Course**, Azerbaijan Engineers Union | March–May 2026
 
-  - **Upcoming (Planned):** Certified SOLIDWORKS Associate (CSWA) - *Mechanical Design*
-  - **Contest:** "Bebras" International Contest on Informatics and Computational Thinking - III place (Nov 2017)
+---
 
------
+### Languages
 
-### 📂 Suggested Public Repositories (Planned / Under Development)
-
-| Repository Idea | Purpose |
-|-----------------|---------|
-| `rotating-equipment-cad` | 3D models and assemblies of industrial centrifugal pumps, valves, and gearboxes. |
-| `engineering-analysis-notes` | Excel sheets and scripts for foundational thermodynamic and structural stress calculations. |
-| `pid-schematics-library` | AutoCAD 2D layouts demonstrating the interpretation of industrial piping and instrumentation diagrams. |
-
-
-
-### 🔄 Current Focus
-
-  - Mastering **SolidWorks FEA (Finite Element Analysis)** for stress testing on mechanical components.
-  - Deepening knowledge in offshore **rotating equipment diagnostics** and basic vibration analysis.
-  - Enhancing proficiency in **SAP PM (Plant Maintenance)** concepts for industrial maintenance planning.
-  - Advancing technical English terminology for seamless integration into multinational engineering teams.
-
------
+- **Azerbaijani:** Native
+- **Turkish:** Fluent
+- **English:** Upper-Intermediate
